@@ -2,13 +2,6 @@
 
 > A responsive Arabic landing page for a Saudi specialty coffee brand, built as part of my frontend development studies at **Eraasoft**.
 
----
-
-## 🖥️ Live Preview
-
-> Coming soon / localhost:5173
-
----
 
 ## 📸 Sections
 
